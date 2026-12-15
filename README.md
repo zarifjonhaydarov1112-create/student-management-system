@@ -43,7 +43,6 @@ student-management-system/
 ├── .github/
 │   └── ISSUE_TEMPLATE/
 │       └── bug_report.md
-├── CONTRIBUTING.md
 ├── CODE_OF_CONDUCT.md
 ├── LICENSE
 ├── .gitignore
@@ -52,7 +51,7 @@ student-management-system/
 
 ## Solved problem example
 
-The original form accepted invalid grades and sometimes accepted whitespace-only names. The solution trims the name, checks that it contains at least two characters, validates the email, requires a course, and restricts grades to 0–100. See [`docs/SOLVED_PROBLEMS.md`](docs/SOLVED_PROBLEMS.md).
+The original form accepted invalid grades and sometimes accepted whitespace-only names. The solution trims the name, checks that it contains at least two characters, validates the email, requires a course, and restricts grades to 0–100. See [SOLVED_PROBLEMS.md](SOLVED_PROBLEMS.md).
 
 ## Git and GitHub workflow
 
@@ -74,18 +73,7 @@ git commit -m "Fix student form validation"
 git push -u origin fix/student-form-validation
 ```
 
-Then open GitHub, create a Pull Request from your branch into the repository's `main` branch, review the changes, and merge it when approved.
-
-### Fork workflow
-
-1. Open the original repository on GitHub and click **Fork**.
-2. Choose your GitHub account as the destination.
-3. Clone your fork (not the original repository).
-4. Create a feature or fix branch.
-5. Commit and push your changes.
-6. Open a Pull Request.
-
-> A Fork is a GitHub copy of another repository. A branch is a separate line of work inside a repository. You do not need to fork your own repository; Fork is used when contributing to someone else's repository.
+You do not need to fork your own repository; Fork is used when contributing to someone else's repository.
 
 ## Data note
 
