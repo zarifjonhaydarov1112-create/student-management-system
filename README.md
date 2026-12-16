@@ -43,6 +43,7 @@ student-management-system/
 ├── .github/
 │   └── ISSUE_TEMPLATE/
 │       └── bug_report.md
+├
 ├── CODE_OF_CONDUCT.md
 ├── LICENSE
 ├── .gitignore
